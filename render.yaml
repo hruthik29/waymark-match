@@ -1,0 +1,11 @@
+# Public demo: fictional providers in memory, no database, provider writes refused.
+services:
+  - type: web
+    name: waymark-match
+    runtime: docker
+    plan: free
+    healthCheckPath: /actuator/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: demo

@@ -37,6 +37,15 @@ npm run dev
 
 Open http://localhost:5173.
 
+Or run the page and the API together in one container, at http://localhost:8080:
+
+```bash
+docker build -t waymark .
+docker run --rm -p 8080:8080 -e SPRING_PROFILES_ACTIVE=demo waymark
+```
+
+`render.yaml` deploys that same image to Render's free plan.
+
 ## Run with Postgres
 
 Leave out the demo profile and set these variables. Flyway creates the tables on startup.
