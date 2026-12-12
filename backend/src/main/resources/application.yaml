@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: waymark-match
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/waymark}
+    username: ${DATABASE_USER:waymark}
+    password: ${DATABASE_PASSWORD:}
+  mvc:
+    problemdetails:
+      enabled: true
+waymark:
+  # Provider writes are refused until a key is set.
+  admin-key: ${WAYMARK_ADMIN_KEY:}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
