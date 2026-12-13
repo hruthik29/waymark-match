@@ -1,4 +1,4 @@
-package dev.waymark.match.api;
+package dev.therapistmatching.api;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
@@ -6,8 +6,8 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.store.ProviderStore;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.store.ProviderStore;
 import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.BeforeEach;

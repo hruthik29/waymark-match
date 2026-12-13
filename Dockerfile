@@ -11,7 +11,7 @@ WORKDIR /build
 COPY backend ./
 COPY --from=page /build/dist ./src/main/resources/static
 # Tests run in CI, where the Postgres container is available.
-RUN sh ./mvnw -q -B package -DskipTests && cp target/waymark-match-*.jar app.jar
+RUN sh ./mvnw -q -B package -DskipTests && cp target/therapist-matching-*.jar app.jar
 
 FROM eclipse-temurin:21-jre
 RUN useradd --system app

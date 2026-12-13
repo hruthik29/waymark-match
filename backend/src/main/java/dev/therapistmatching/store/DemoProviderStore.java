@@ -1,8 +1,8 @@
-package dev.waymark.match.store;
+package dev.therapistmatching.store;
 
-import static dev.waymark.match.domain.Profiles.SessionFormat.IN_PERSON;
-import static dev.waymark.match.domain.Profiles.SessionFormat.PHONE;
-import static dev.waymark.match.domain.Profiles.SessionFormat.VIDEO;
+import static dev.therapistmatching.domain.Profiles.SessionFormat.IN_PERSON;
+import static dev.therapistmatching.domain.Profiles.SessionFormat.PHONE;
+import static dev.therapistmatching.domain.Profiles.SessionFormat.VIDEO;
 import static java.time.DayOfWeek.FRIDAY;
 import static java.time.DayOfWeek.MONDAY;
 import static java.time.DayOfWeek.SATURDAY;
@@ -10,9 +10,9 @@ import static java.time.DayOfWeek.THURSDAY;
 import static java.time.DayOfWeek.TUESDAY;
 import static java.time.DayOfWeek.WEDNESDAY;
 
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.SessionFormat;
-import dev.waymark.match.domain.Profiles.TimeWindow;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.SessionFormat;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
 import java.time.DayOfWeek;
 import java.util.ArrayList;
 import java.util.List;

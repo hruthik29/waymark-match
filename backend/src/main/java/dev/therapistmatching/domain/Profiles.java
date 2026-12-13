@@ -1,4 +1,4 @@
-package dev.waymark.match.domain;
+package dev.therapistmatching.domain;
 
 import java.time.DayOfWeek;
 import java.util.Set;

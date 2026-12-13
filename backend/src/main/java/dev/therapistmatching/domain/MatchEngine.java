@@ -1,8 +1,8 @@
-package dev.waymark.match.domain;
+package dev.therapistmatching.domain;
 
-import dev.waymark.match.domain.Profiles.ClientNeeds;
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.TimeWindow;
+import dev.therapistmatching.domain.Profiles.ClientNeeds;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;

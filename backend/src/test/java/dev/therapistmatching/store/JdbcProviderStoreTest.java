@@ -1,11 +1,11 @@
-package dev.waymark.match.store;
+package dev.therapistmatching.store;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import dev.waymark.match.TestcontainersConfiguration;
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.SessionFormat;
-import dev.waymark.match.domain.Profiles.TimeWindow;
+import dev.therapistmatching.TestcontainersConfiguration;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.SessionFormat;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
 import java.time.DayOfWeek;
 import java.util.Set;
 import java.util.UUID;

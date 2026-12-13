@@ -1,8 +1,8 @@
-package dev.waymark.match.store;
+package dev.therapistmatching.store;
 
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.SessionFormat;
-import dev.waymark.match.domain.Profiles.TimeWindow;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.SessionFormat;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
 import java.sql.Array;
 import java.sql.ResultSet;
 import java.sql.SQLException;

@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t waymark .
-      - run: docker run -d --memory 512m -e SPRING_PROFILES_ACTIVE=demo -e PORT=10000 -p 10000:10000 waymark
+      - run: docker build -t therapist-matching .
+      - run: docker run -d --memory 512m -e SPRING_PROFILES_ACTIVE=demo -e PORT=10000 -p 10000:10000 therapist-matching
       - run: curl -fsS --retry 30 --retry-delay 2 --retry-all-errors localhost:10000/actuator/health
       - run: curl -fsS localhost:10000/ | grep -q 'id="root"'

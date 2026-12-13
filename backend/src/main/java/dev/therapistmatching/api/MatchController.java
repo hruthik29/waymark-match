@@ -1,11 +1,11 @@
-package dev.waymark.match.api;
+package dev.therapistmatching.api;
 
-import dev.waymark.match.domain.MatchEngine;
-import dev.waymark.match.domain.Profiles.ClientNeeds;
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.SessionFormat;
-import dev.waymark.match.domain.Profiles.TimeWindow;
-import dev.waymark.match.store.ProviderStore;
+import dev.therapistmatching.domain.MatchEngine;
+import dev.therapistmatching.domain.Profiles.ClientNeeds;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.SessionFormat;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
+import dev.therapistmatching.store.ProviderStore;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.AssertTrue;
 import jakarta.validation.constraints.Max;
@@ -77,7 +77,7 @@ class MatchController {
     private final ProviderStore providers;
     private final byte[] adminKey;
 
-    MatchController(ProviderStore providers, @Value("${waymark.admin-key:}") String adminKey) {
+    MatchController(ProviderStore providers, @Value("${app.admin-key:}") String adminKey) {
         this.providers = providers;
         this.adminKey = adminKey.getBytes(StandardCharsets.UTF_8);
     }

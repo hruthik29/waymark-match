@@ -128,7 +128,7 @@ export function App() {
   return (
     <main>
       <section className="intro">
-        <h1>Waymark</h1>
+        <h1>Therapist Matching</h1>
         <p>Find a therapist, and see exactly why each one was suggested.</p>
         <p className="note">Demo with fictional providers. Your answers aren't saved.</p>
       </section>

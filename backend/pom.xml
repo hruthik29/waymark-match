@@ -8,10 +8,10 @@
 		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>dev.waymark</groupId>
-	<artifactId>waymark-match</artifactId>
+	<groupId>dev.therapistmatching</groupId>
+	<artifactId>therapist-matching</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>waymark-match</name>
+	<name>therapist-matching</name>
 	<description>Explainable therapist matching service</description>
 	<properties>
 		<java.version>21</java.version>

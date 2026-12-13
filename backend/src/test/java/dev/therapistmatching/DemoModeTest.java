@@ -1,8 +1,8 @@
-package dev.waymark.match;
+package dev.therapistmatching;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import dev.waymark.match.store.ProviderStore;
+import dev.therapistmatching.store.ProviderStore;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

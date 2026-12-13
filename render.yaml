@@ -1,7 +1,7 @@
 # Public demo: fictional providers in memory, no database, provider writes refused.
 services:
   - type: web
-    name: waymark-match
+    name: therapist-matching
     runtime: docker
     plan: free
     healthCheckPath: /actuator/health

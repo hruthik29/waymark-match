@@ -1,6 +1,6 @@
-package dev.waymark.match.store;
+package dev.therapistmatching.store;
 
-import dev.waymark.match.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.Provider;
 import java.util.List;
 
 public interface ProviderStore {

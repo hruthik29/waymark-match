@@ -1,17 +1,17 @@
-package dev.waymark.match.domain;
+package dev.therapistmatching.domain;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.assertj.core.api.Assertions.within;
 
-import dev.waymark.match.domain.MatchEngine.Exclusion;
-import dev.waymark.match.domain.MatchEngine.Factor;
-import dev.waymark.match.domain.MatchEngine.FactorScore;
-import dev.waymark.match.domain.MatchEngine.Match;
-import dev.waymark.match.domain.Profiles.ClientNeeds;
-import dev.waymark.match.domain.Profiles.Provider;
-import dev.waymark.match.domain.Profiles.SessionFormat;
-import dev.waymark.match.domain.Profiles.TimeWindow;
+import dev.therapistmatching.domain.MatchEngine.Exclusion;
+import dev.therapistmatching.domain.MatchEngine.Factor;
+import dev.therapistmatching.domain.MatchEngine.FactorScore;
+import dev.therapistmatching.domain.MatchEngine.Match;
+import dev.therapistmatching.domain.Profiles.ClientNeeds;
+import dev.therapistmatching.domain.Profiles.Provider;
+import dev.therapistmatching.domain.Profiles.SessionFormat;
+import dev.therapistmatching.domain.Profiles.TimeWindow;
 import java.time.DayOfWeek;
 import java.util.List;
 import java.util.Set;
