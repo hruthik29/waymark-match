@@ -1,4 +1,4 @@
-# therapist-matching
+# Therapist Matching
 
 Therapist matching that shows its reasoning. It filters on hard requirements first, then ranks whoever is left with a score that breaks down into points a person can check.
 
